@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#101010">
+  <title>Simit Launcher Mobile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand"><div class="brand-mark">S</div><div><b>SİMİT</b><small>LAUNCHER MOBILE</small></div></div>
+      <button class="icon-btn" id="settingsBtn" aria-label="Ayarlar">⚙</button>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="eyebrow">JAVA EDITION • ANDROID</div>
+        <h1>Macera<br><em>başlasın.</em></h1>
+        <p>Minecraft Java dünyan cebinde.</p>
+        <div class="hero-chip"><span class="dot"></span> Launcher arayüz önizlemesi</div>
+      </section>
+      <section class="panel">
+        <div class="section-head"><h2>Oyun profili</h2><span class="muted">01 / PLAY</span></div>
+        <label for="version">Minecraft sürümü</label>
+        <select id="version"><option>1.21.11</option><option>1.21.10</option><option>1.21.8</option><option>1.20.4</option><option>1.19.4</option></select>
+        <div class="two-col">
+          <div><label for="loader">Mod yükleyici</label><select id="loader"><option>Vanilla</option><option>Fabric</option><option>Forge</option><option>NeoForge</option></select></div>
+          <div><label for="ram">RAM</label><select id="ram"><option>2 GB</option><option selected>3 GB</option><option>4 GB</option></select></div>
+        </div>
+        <button class="play-btn" id="playBtn"><span>▶</span> OYUNU BAŞLAT</button>
+        <p class="notice" id="playNotice">Bu ekran şu an arayüz prototipidir; oyun motoru henüz bağlanmadı.</p>
+      </section>
+      <section class="panel">
+        <div class="section-head"><h2>Mod keşfet</h2><span class="muted">MODRINTH</span></div>
+        <div class="search-row"><input id="modSearch" placeholder="Mod ara (ör. Sodium)"><button id="searchBtn">ARA</button></div>
+        <div id="modResults" class="results"><div class="empty">Mod aramak için bir isim yaz.</div></div>
+        <p class="notice">Mod araması Modrinth kataloğunu listeler. İndirme ve oyuna kurma için yerel Android motor entegrasyonu gerekir.</p>
+      </section>
+      <section class="quick-grid">
+        <button class="quick-card" data-tab="packs"><span>▧</span><b>Kaynak paketleri</b><small>Texture paketlerini yönet</small></button>
+        <button class="quick-card" data-tab="shaders"><span>✧</span><b>Shader'lar</b><small>Uyumlu görseller</small></button>
+        <button class="quick-card" data-tab="controls"><span>⌖</span><b>Kontroller</b><small>Klasik mobil düzen</small></button>
+        <button class="quick-card" data-tab="settings"><span>⚙</span><b>Ayarlar</b><small>Performans ve görünüm</small></button>
+      </section>
+      <section class="panel" id="controlsPanel">
+        <div class="section-head"><h2>Dokunmatik kontrol düzeni</h2><span class="muted">CLASSIC</span></div>
+        <div class="control-preview">
+          <div class="dpad"><span>▲</span><div><span>◀</span><span>●</span><span>▶</span></div><span>▼</span></div>
+          <div class="action-keys"><button>⤒</button><button>⚔</button><button>▦</button></div>
+        </div>
+        <p class="notice">Bu yerleşim önizlemedir. Gerçek oyun içi tuşlar Amethyst/Android oyun katmanına bağlanınca çalışır.</p>
+      </section>
+    </main>
+    <nav class="bottom-nav"><button class="active">⌂<small>Ana sayfa</small></button><button data-scroll="modSearch">▦<small>Modlar</small></button><button data-scroll="controlsPanel">⌖<small>Kontroller</small></button><button id="navSettings">⚙<small>Ayarlar</small></button></nav>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
